@@ -1,0 +1,11 @@
+# API Key & Browser Session (NEVER commit!)
+key.txt
+pta_edge_profile/
+
+# Runtime & Generated Artifacts
+.pta_ui.pid
+pta_solution.*
+*.exe
+*.log
+__pycache__/
+*.py[cod]

@@ -1,0 +1,2 @@
+# 将本文件复制并重命名为 key.txt，然后把下方占位符替换为你的 DeepSeek API Key（不要加引号）
+PASTE_NEW_KEY_HERE
